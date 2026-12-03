@@ -8,8 +8,57 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
     $('.play-button').click(clickedPlayButton);
     $('.exercise-button').click(clickedExerciseButton);
     $('.rest-button').click(clickedRestButton);
-  
 
+    // Examples of the Chrome DevTools
+    console.info("Pet app loaded successfully.");
+    console.log("Current pet information:", pet_info);
+
+    console.warn("Warning: Coco's weight and happiness have limits.");
+
+    console.error("Example error message for DevTools practice.");
+
+  console.table([
+    {
+      name: pet_info.name,
+      weight: pet_info.weight,
+      happiness: pet_info.happiness
+    },
+    {
+      name: "Example Pet",
+      weight: 10,
+      happiness: 80
+    }
+  ]);
+
+  console.group("Coco's Current Status");
+  console.log("Name:", pet_info.name);
+  console.log("Weight:", pet_info.weight);
+  console.log("Happiness:", pet_info.happiness);
+  console.groupEnd();
+
+  console.log(
+    "%cCustom styled message: Coco is ready to play!",
+    "color: white; background: #2e8b57; padding: 6px; font-weight: bold;"
+  );
+
+  // 404 browser error example
+  var missingImage = new Image();
+  missingImage.src = "missing-image-404.png";
+
+  // TypeError browser error example
+  setTimeout(function() {
+    var undefinedPetValue;
+    console.log(undefinedPetValue.length);
+  }, 3000);
+
+  // Violation example
+  $('.exercise-button').on('click', function() {
+    var startTime = performance.now();
+
+    while (performance.now() - startTime < 150) {
+      // Intentional delay for Chrome DevTools practice.
+    }
+  });
   
     
   })
