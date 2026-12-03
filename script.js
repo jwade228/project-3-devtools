@@ -55,7 +55,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
   $('.exercise-button').on('click', function() {
     var startTime = performance.now();
 
-    while (performance.now() - startTime < 150) {
+    while (performance.now() - startTime < 1000) {
       // Intentional delay for Chrome DevTools practice.
     }
   });
