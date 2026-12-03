@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>My Giga Pet: Coco</title>
+    <meta name="description" content="A cool thing made with Glitch">
+    <link id="favicon" rel="icon" href="https://glitch.com/edit/favicon-app.ico" type="image/x-icon">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-2.2.1.min.js"
+            integrity="sha256-gvQgAFzTH6trSrAWoH1iPo9Xc96QxSZ3feW6kem+O00="
+            crossorigin="anonymous"></script>
+
+    <script src="script.js" defer></script>
+
+  </head>
+  <body>
+    <header>
+      <h1>
+        This is my Giga Pet: Coco!
+      </h1>
+      <p>You can interact with Coco by using the buttons below to give him treats, play with him, exercise him, or let him rest!</p>
+    </header>
+
+    <main>
+      <section class="pet-image-container">
+         <!-- Replace pet image with your own pet image -->
+        <img class="pet-image" src="images/mypet.jpeg" alt="A picture of my dog Coco">
+      </section>
+      <section class="dashboard">
+        <div>Name: <strong><span class="name"></span></strong></div>
+        <div>Weight: <strong><span class="weight"></span> pounds</strong></div>
+        <div>Happiness: <strong><span class="happiness"></span> tail wags per minute</strong></div>
+        <div>Mood: <strong><span class="mood">Happy</span></strong></div>
+        <div class="button-container">
+          <button class="treat-button">
+            Treat
+          </button>
+          <button class="play-button">
+            Play
+          </button>
+          <button class="exercise-button">
+            Exercise
+          </button>
+          <button class="rest-button">
+            Rest
+          </button>
+        </div>
+
+        <div id="pet-message">
+          Your pet is waiting patiently for you!
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>

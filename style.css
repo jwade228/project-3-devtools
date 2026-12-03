@@ -1,0 +1,140 @@
+
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #dff6ff, #fce4ec);
+  color: #243447;
+  }
+  
+  main {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    min-height: 400px;
+    padding: 30px;
+  }
+  
+  header {
+    padding: 35px 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+    border-bottom: 4px solid #007bff;
+  }
+  
+  h1 {
+  margin: 0;
+  font-size: 55px;
+  color: #007bff;
+  }
+  
+  header p {
+    width: 100%;
+    max-width: none;
+    margin: 10px auto 0;
+    text-align: center;
+    color: #555;
+    font-size: 20px;
+  }
+  .bold {
+    font-weight: bold;
+  }
+  
+  p {
+    max-width: 600px;
+  }
+  
+  
+  li {
+    margin-bottom: 5px;
+  }
+  
+  footer {
+    padding-top: 25px;
+    border-top: 1px solid black;
+  }
+  
+  footer a {
+    float:left;
+    margin:5px;
+  }
+  
+  .pet-image {
+    width: 290px;
+    height:290px;
+    object-fit: cover;
+    border-radius: 12px;
+    display:block;
+  }
+  
+  .dashboard div {
+    display:block;
+    margin-bottom: 10px;
+  }
+  
+  .pet-image-container {
+   padding: 20px;
+   background-color: white;
+   border-radius: 15px;
+   box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+
+  }
+  
+  .dashboard {
+    min-width: 300px;
+    padding:30px;
+    background-color: #f8f9fa;
+    color:#243447;
+    border-top: 4px solid #007bff;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  .dashboard > div {
+    margin-bottom: 15px;
+    font-size: 18px;
+  }
+
+  .dashboard strong {
+    color: #8b5e3c;
+  }
+  .button-container {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .button-container button {
+  min-width: 100px;
+  padding: 10px 13px;
+  border: none;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  }
+
+  .button-container button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+  }
+
+  #pet-message {
+  margin-top: 20px;
+  padding: 12px;
+  background-color:#fff3cd;
+  border: 2px solid #f0ad4e;
+  border-radius: 8px;
+  color:#856404;
+  font-style: italic;
+  text-align: center;
+  }
