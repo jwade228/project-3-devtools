@@ -68,7 +68,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
   
     function clickedTreatButton() {
     // Treats make coco happier but makes him gain some weight.
-    pet_info.happiness += 10;
+    pet_info.happiness -= 10;
     pet_info.weight += 2;
     showPetMessage("Coco loved his treat!");
       checkAndUpdatePetInfoInHtml();
